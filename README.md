@@ -20,6 +20,7 @@ Current state of the game after all tutorials is implemented in [game scene](htt
 - Intro screen, main menu
 - Remap default keybindings 
 - Pause
+- Music and SFX
 
 ## Running 
 To run the project, Godot 4.7 is required. Just import the project into the Godot Editor and run the main scene (Game).
