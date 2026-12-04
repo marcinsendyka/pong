@@ -38,6 +38,6 @@ in `tutorials/` directory you can find some sample scenes, showcasing nodes beha
 1. Paddle, how to create, few different options in [tutorial/paddle](https://github.com/marcinsendyka/pong/tree/main/tutorial/paddle). [Related blog post on gamedev-journal blog](https://gamedev-journal.xyz/posts/pong-paddle/).
 1. Level, how to glue toghether Ball, Paddle and detect goal [tutorial/ball](https://github.com/marcinsendyka/pong/tree/main/tutorial/level). [Related blog post on gamedev-journal blog](https://gamedev-journal.xyz/posts/pong-level/).
 1. HUD, display score and countdown before match. [tutorial/hud](https://github.com/marcinsendyka/pong/tree/main/tutorial/hud). [Related blog post on gamedev-journal blog](https://gamedev-journal.xyz/posts/pong/hud/).
-
+1. Sound and music, creating own sounds, using stream nodes. [tutorial/sound](https://github.com/marcinsendyka/pong/tree/main/tutorial/sound). [Related blog post on gamedev-journal blog](https://gamedev-journal.xyz/posts/pong/music-sound/)
 
 [Pong official demo project](https://github.com/godotengine/godot-demo-projects/tree/master/2d/pong)
